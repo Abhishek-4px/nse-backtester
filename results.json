@@ -1,0 +1,118 @@
+{
+ "data": "REAL (yfinance, split/dividend-adjusted closes)",
+ "metrics": {
+  "NIFTY SMA(50/200), full-sample": {
+   "CAGR %": 3.12,
+   "Vol %": 11.58,
+   "Sharpe": 0.32,
+   "MaxDD %": -42.36,
+   "Turnover/yr": 1.38,
+   "Hit %": 53.6
+  },
+  "NIFTY buy&hold (full)": {
+   "CAGR %": 9.86,
+   "Vol %": 16.15,
+   "Sharpe": 0.66,
+   "MaxDD %": -38.44,
+   "Turnover/yr": 0.09,
+   "Hit %": 53.2
+  },
+  "Momentum 12-1 top2/4, full-sample": {
+   "CAGR %": 9.31,
+   "Vol %": 19.67,
+   "Sharpe": 0.55,
+   "MaxDD %": -50.97,
+   "Turnover/yr": 3.88,
+   "Hit %": 51.2
+  },
+  "4-stock equal-wt buy&hold (full)": {
+   "CAGR %": 14.03,
+   "Vol %": 17.76,
+   "Sharpe": 0.83,
+   "MaxDD %": -34.88,
+   "Turnover/yr": 0.09,
+   "Hit %": 52.1
+  },
+  "NIFTY SMA walk-forward OOS": {
+   "CAGR %": 8.24,
+   "Vol %": 11.05,
+   "Sharpe": 0.77,
+   "MaxDD %": -14.93,
+   "Turnover/yr": 4.18,
+   "Hit %": 54.4
+  },
+  "NIFTY buy&hold (same OOS dates)": {
+   "CAGR %": 9.91,
+   "Vol %": 16.92,
+   "Sharpe": 0.64,
+   "MaxDD %": -38.44,
+   "Turnover/yr": 0.12,
+   "Hit %": 53.4
+  }
+ },
+ "walk_forward_picks": [
+  [
+   "2018-01-24",
+   [
+    20,
+    200
+   ]
+  ],
+  [
+   "2019-02-01",
+   [
+    10,
+    100
+   ]
+  ],
+  [
+   "2020-02-14",
+   [
+    10,
+    100
+   ]
+  ],
+  [
+   "2021-02-18",
+   [
+    10,
+    100
+   ]
+  ],
+  [
+   "2022-02-24",
+   [
+    10,
+    100
+   ]
+  ],
+  [
+   "2023-03-01",
+   [
+    10,
+    100
+   ]
+  ],
+  [
+   "2024-03-12",
+   [
+    50,
+    100
+   ]
+  ],
+  [
+   "2025-03-19",
+   [
+    10,
+    100
+   ]
+  ],
+  [
+   "2026-03-25",
+   [
+    10,
+    100
+   ]
+  ]
+ ]
+}
